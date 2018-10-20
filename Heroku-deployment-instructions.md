@@ -6,5 +6,5 @@ Using Git, add your Heroku repo as a remote using either (or both) your local en
 
 Some features of Commissulator use Chrome as a 'headless driver'.  If you want to use these, add these buildpacks to your Heroku instance.
 
-`heroku/google-chrome  
-heroku/chromedriver`
+`heroku/google-chrome`  
+`heroku/chromedriver`

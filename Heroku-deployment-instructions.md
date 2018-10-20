@@ -5,5 +5,6 @@ Begin by creating or accessing your account.  Then create an app with a name tha
 Using Git, add your Heroku repo as a remote using either (or both) your local environment, or one connected to your GitHub (which you can do within Heroku's web portal).
 
 Some features of Commissulator use Chrome as a 'headless driver'.  If you want to use these, add these buildpacks to your Heroku instance.
-`heroku/google-chrome
+
+`heroku/google-chrome  
 heroku/chromedriver`

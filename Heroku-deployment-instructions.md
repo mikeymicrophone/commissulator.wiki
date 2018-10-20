@@ -1,0 +1,9 @@
+Heroku offers everything you need to run this app for free, possibly without even entering a credit card.
+
+Begin by creating or accessing your account.  Then create an app with a name that you like, and can easily share with your QA collaborators.  Be aware that your deployment will be publicly accessible at https://your-heroku-app-name.herokuapp.com - so if your app was named 'federico-commissulator-qa', the URL would be https://federico-commissulator-qa.herokuapp.com .  You would also be free to assign other domains to the server, such as https://qa.federico.biz
+
+Using Git, add your Heroku repo as a remote using either (or both) your local environment, or one connected to your GitHub (which you can do within Heroku's web portal).
+
+Some features of Commissulator use Chrome as a 'headless driver'.  If you want to use these, add these buildpacks to your Heroku instance.
+`heroku/google-chrome
+heroku/chromedriver`

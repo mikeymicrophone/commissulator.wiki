@@ -8,3 +8,9 @@ Some features of Commissulator use Chrome as a 'headless driver'.  If you want t
 
 `heroku/google-chrome`  
 `heroku/chromedriver`
+
+Once you push your code to Heroku, it will install the app's dependencies, and as long as you run all migrations, it will work.  Suggested add-ons include:
+
+Timber.io Logging  
+Heroku Scheduler  
+Rollbar

@@ -64,7 +64,7 @@ RAILS_ENV=development_orchard rails db:migrate
 ```
 where, again, 'orchard' should be replaced with your code word.
 
-6. You may want to set the value of RAILS_ENV in a durable way so that it doesn't need to be explicitly typed while performing command-line processes or starting Rails.  Expedient ways to do so can be discussed below.
+6. You may want to set the value of COMMISSULATOR_ENV to your environment name so that it doesn't need to be explicitly typed while performing command-line processes or starting Rails.
 
 7. Commit the .yml.enc file and push to GitHub so I can add credentials to it.  You will also provide some of the credentials yourself, as shown below.
 

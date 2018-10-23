@@ -2,7 +2,7 @@ The only database entries that are somewhat required for the app to work as expe
 
 You can generate a package with `rake db:seed`.
 
-Then, create an initializer which will define the following environment variables.  I call mine `aalpha_dev_constants.rb` so that it loads (alphabetically) before my other initializers.
+Then, create an initializer which will define the following environment variables.  I call mine `aalpha_dev_constants.rb` so that it loads (alphabetically) before my other initializers.  Add the file to your .gitignore manifest.
 
 ```
 ENV['SENIOR_AGENT_EMAIL'] = 'frederico@babygitter.com'

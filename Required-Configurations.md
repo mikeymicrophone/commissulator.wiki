@@ -17,3 +17,14 @@ ENV['FOLLOW_UP_BOSS_STAGE_ID_EMPLOYER'] = '23'
 ENV['COOKIE_ENCRYPTION_KEY'] = "fca1b92883c1c17958dbe6354ecf291d"
 ```
 Note: these numbers have all been changed.  They won't give you access to any deployed instances of Commissulator.
+
+The model class for users of Commissulator is called Avatar.  You can create an account through the web interface or the Rails console.  Here's an example of how to confirm and activate your avatar (after requesting an account through the browser), and give it admin privileges.
+```
+avatar = Avatar.first
+avatar.confirm
+avatar.activated = true
+avatar.admin = true
+avatar.save
+```
+
+Make an Agent with the same first name as your avatar.  This can be done after you log in.  Ensure the variable ENV['SENIOR_AGENT_FIRST_NAME'] matches the name of this agent (or at least some agent).

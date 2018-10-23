@@ -8,4 +8,10 @@ To run the app, follow the normal complement of Rails conventions, explained bel
 
 [[Local installation instructions]]
 
+[[Contribution Guide]]
+
+[[Required Configurations]]
+
+[[Optional Configurations]]
+
 [[Heroku deployment instructions]]

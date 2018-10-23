@@ -1,0 +1,1 @@
+Rollbar tokens will be distributed so I can get data on what is happening for various contributors.  If you want access to the Rollbar, let's work that out.  You might have to use your own token, which you can get free through Heroku.

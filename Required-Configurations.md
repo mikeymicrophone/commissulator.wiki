@@ -27,4 +27,4 @@ avatar.admin = true
 avatar.save
 ```
 
-Make an Agent with the same first name as your avatar.  This can be done after you log in.  Ensure the variable ENV['SENIOR_AGENT_FIRST_NAME'] matches the name of this agent (or at least some agent).
+Make an Agent with the same first name as your avatar.  This can be done after you log in.  Set the agent's avatar_id to your avatar.  Ensure the variable ENV['SENIOR_AGENT_FIRST_NAME'] matches the name of this agent (or at least some agent).

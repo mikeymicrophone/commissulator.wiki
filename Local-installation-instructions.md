@@ -7,6 +7,8 @@
 
 Now you are ready to use the app to configure itself.
 
+If you are a contributor, you will be using a tailored environment rather than the de facto development environment.  Review the steps in the [[Contributor Guide]].
+
 1. Edit config/database.yml to your liking.  Most probably, you just have to choose a database name or accept the one that's there.
 2. `rake db:create` and `rake db:migrate`
 3. Start the app with `rails s` and point a browser at 'localhost:3000' to create the first admin account.

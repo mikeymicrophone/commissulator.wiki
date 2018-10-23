@@ -6,7 +6,7 @@ Please begin by forking this repository.  As you add code, commit it to a featur
 
 The use of feature branches is recommended so that you could handle multiple tickets during overlapping time frames.  Sometimes one ticket will build upon the technology created for another, so in cases like that it would be fine for one branch to be based off another (non-master) branch.
 
-To run the app locally, you'll be establishing your own development environment file.  This could include your name, as in `development-randall.rb` or any other identifier such as `development-candle.rb` since you won't necessarily be the only one using it.  That environment will have access to a set of credentials managed by the gem `rails-env-credentials`.  Therefore, the credentials will be encrypted should you choose to commit them to the repo.
+To run the app locally, you'll be establishing your own development environment file.  This could be any identifier such as `development_candle.rb`; you won't necessarily be the only one using it.  That environment will have access to a set of credentials managed by the gem `rails-env-credentials`.  Therefore, the credentials will be encrypted should you choose to commit them to the repo.
 
 Depending on what feature you work on, you will either need just a few credentials, or a bunch.  In some cases we'll provide the credentials, and in others we'll instruct you on how to obtain them.
 
@@ -18,7 +18,41 @@ Follow these steps to prepare your development environment.
 ```
 EDITOR=vi rails env_credentials:edit -e development_orchard
 ```
-In place of 'orchard', use your code word.  This will create `config/credentials-development_orchard.yml.enc` and `/config/master-development_orchard.key`, while adding the latter to `.gitignore`.  You should replace the contents of the file you are editing with the credentials shown in the comment above this.
+In place of 'orchard', use your code word.  This will create `config/credentials-development_orchard.yml.enc` and `/config/master-development_orchard.key`, while adding the latter to `.gitignore`.  You should replace the contents of the file you are editing with these credentials.
+```
+aws:
+  access_key_id: t
+  secret_access_key: t
+
+sending_email:
+  username: commissulator.development
+  password: t
+
+follow_up_boss:
+  api_key: t
+  subdomain: t
+
+google:
+  client_id: t.apps.googleusercontent.com
+  client_secret: t
+
+contactually:
+  application_id: t
+  secret: t
+  token: t
+
+microsoft:
+  application_id: t
+  public_key: t
+  secret: https://stackoverflow.com/questions/52881340/how-does-one-open-or-view-the-private-key-delivered-from-the-microsoft-applicati
+  password: t
+
+rollbar:
+  access_token: t
+
+# Used as the base secret for all MessageVerifiers in Rails, including the one protecting cookies.
+secret_key_base: t
+```
 4. Edit `config/database.yml` and add a db configuration for your environment.  Postgresql is strongly recommended.  If that platform isn't plausible for you, be aware that it may interfere with your ability to contribute.  However, you are welcome to try.
 5. Prepare your database by specifying your environment in the commands
 ```

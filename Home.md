@@ -15,3 +15,5 @@ To run the app, follow the normal complement of Rails conventions, explained bel
 [[Optional Configurations]]
 
 [[Heroku deployment instructions]]
+
+[[Dependency versions]]

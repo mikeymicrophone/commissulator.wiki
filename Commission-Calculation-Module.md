@@ -1,0 +1,5 @@
+When a real estate agent helps a client find a place to rent, they are paid a commission, which is usually determined by a formula which multiples the annual rent by 15% (or the prevailing rate in their city).  When multiple agents collaborate in the process of finding the client an apartment, they often split the commission.
+
+Commissulator's Commission Calculation Module is used to apply various formulas to these splits, based largely on which roles were played by each agent.  Some of the splits are 50-50, but others are more nuanced.  Commissulator can take the base data about a deal, track the involvements of agents in various capacities, and generate the paperwork that is used by the administrative staff in a given office.  The paperwork includes the exact payouts for each agent, which are visible to admin users, but the print preview that omits these is also visible to other users.
+
+There is also a client-side calculator which assists in the data entry process.  This is a group of formulas that update some of the financial fields based on which type of deal is being processed.
